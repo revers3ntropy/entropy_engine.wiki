@@ -1,4 +1,4 @@
-The image is a component of a sprite which can contain a image, which is displayed at the sprites location.
+The image is a component of a sprite which can contain a image, which is displayed at the sprite's body's location.
 
 The image object can be initialised using:
 
