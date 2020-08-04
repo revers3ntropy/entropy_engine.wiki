@@ -1,4 +1,4 @@
-Here is a simple game that I have made using the engine:
+Here is a simple game that I have made using the engine. It is currently a little 0 which can move around and jump on a invisible platform.
 
 ```python
 import entropy_engine as ee
