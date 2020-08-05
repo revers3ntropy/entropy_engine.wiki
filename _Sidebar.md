@@ -5,7 +5,6 @@
   <li>[[Sprites]]
   <li>[[Scripts]]
     <ul><li>[[built in functions]]</li></ul></li>
-    <li>[[Key inputs]]
   <li>[[Components]]
     <ul>
       <li>[[body component]]</li>
