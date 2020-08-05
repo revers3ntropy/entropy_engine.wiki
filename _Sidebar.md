@@ -1,5 +1,5 @@
 <ul>
-  <li>[[Wiki components]]
+  <li>[[Components]]
     <ul>
       <li>Sub-page</li>
       <li>Sub-page two</li>
