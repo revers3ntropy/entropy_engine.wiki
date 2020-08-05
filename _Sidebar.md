@@ -2,10 +2,10 @@
   <li>[[Home]]
   <li>[[Components]]
     <ul>
-      <li>[[Component (UI and sprite): body]]</li>
-      <li>[[Component (sprite): collider]]</li>
-      <li>[[Component (sprite): image]]</li>
-      <li>[[Component (UI): Buttons]]</li>
+      <li>[[body component]]</li>
+      <li>[[collider component]]</li>
+      <li>[[image component]]</li>
+      <li>[[button components]]</li>
     </ul>
 </li>
 </ul>
