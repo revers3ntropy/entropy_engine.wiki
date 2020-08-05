@@ -6,10 +6,10 @@ If you fall off, then the death counter goes up.
 ```python
 # initialising entropy engine
 import entropy_engine as ee
-ee.init()
+ee.init((1000, 750))
 
 
-# the script to control the player
+# the script to control the player (this might be in another file in your game, but I have everything in one file for simplicity)
 class PlayerController:
     def __init__(self, body, collider):
         self.body = body
@@ -18,7 +18,7 @@ class PlayerController:
         self.deaths = 0
         # some player initialisation
         self.body.set_gravity(1)
-        self.collider.set_bounce(0.4)
+        self.collider.set_bounce(1)
 
     def die(self):
         # sends the player back to the start
@@ -29,6 +29,7 @@ class PlayerController:
 
     # automatically called every tick
     def update(self):
+        ee.get_center()
         # player movement
         if ee.keypress(ee.py.K_LEFT) or ee.keypress(ee.py.K_a):
             self.body.move((-2, 0))
@@ -44,7 +45,7 @@ class PlayerController:
         self.colliding_with = None
 
         # if the player has fallen out the world, then die
-        if self.body.get_position()[1] > 750:
+        if self.body.get_position()[1] > 1000:
             self.die()
 
     # automatically called when a collision is detected
@@ -82,25 +83,6 @@ class Obstacle:
         self.image = self.sprite.add_component('image')
         self.image.set_image_from_file('graphics/obstacle.png')
 
-    """
-    you could put a sub-class in here which is the obstacles script, like this:
-    
-    class ObstacleController:
-        def __init__(self, body):
-            self.body = body
-            
-        def update(self):
-            # makes the platform move along
-            self.body.move((1, 0))
-            
-    # automatically called when the program is run
-    def start(self):
-        # creates a new script component
-        self.obstacle_controller = self.sprite.add_component('script')
-        # adds our sub-class script to the Obstacle
-        self.obstacle_controller.set_script(ObstacleController(self.body))
-    """
-
 
 # this is a list of the locations for our obstacle
 obstacle_locations = [
@@ -129,7 +111,7 @@ player.add_component('image').set_image_from_file('graphics/retro_8x10/0.png')
 player.add_component('script').set_script(PlayerController(player_body, player_collider))
 
 
-# this scriopt controls the UI element death_counter, initialised below
+# this script controls the UI element death_counter, initialised below
 class DeathCounterController:
     def __init__(self, player_controller, text):
         # this is the script PlayerController, which has the function get_deaths()
@@ -156,5 +138,4 @@ camera_controller.set_script(CameraController(ee.find_sprite('camera').get_compo
 
 # runs the game
 ee.run_game()
-
 ```
