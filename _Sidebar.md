@@ -3,11 +3,13 @@
   <li>[[Getting Started]]
   <li>[[Example Game]]
   <li>[[Sprites]]
+    <ul>
+       <li>[[prefabs]]
+    </ul>
   <li>[[Scripts]]
     <ul>
       <li>[[built in functions]]
       <li>[[Initialiser]]
-      <li>[[prefabs]]
     </ul>
   <li>[[Components]]
     <ul>
