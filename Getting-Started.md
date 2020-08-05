@@ -11,7 +11,7 @@ ee.init()
 This will bring the game engine into your project, and start it up when you run it. 
 Then we can start on our game! 
 
-In your project, you only have access to some functions like keypress() and set_window_size(), but also sprites and UI elements. These are the thing which will appear in your game. See the sprite and ui pages for more information, but to create one of each, you do the following:
+In your project, you only have access to some functions like keypress() and set_window_size(), but also sprites and UI elements. These are the thing which will appear in your game. The way you run the actual game is simply saying entropy_engine.run(). See the sprite and ui pages for more information on those, but to create one of each, you do the following:
 
 ```python
 new_sprite = ee.create_sprite('name')
