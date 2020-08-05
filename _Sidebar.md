@@ -1,5 +1,11 @@
 <ul>
   <li>[[Home]]
+  <li>[[Getting Started]]
+  <li>[[Example Game]]
+  <li>[[Sprites]]
+  <li>[[Scripts]]
+    <ul><li>[[built in functions]]</li></ul></li>
+    <li>[[Key inputs]]
   <li>[[Components]]
     <ul>
       <li>[[body component]]</li>
@@ -7,5 +13,8 @@
       <li>[[image component]]</li>
       <li>[[button components]]</li>
     </ul>
-</li>
+    </li>
+    <li>[[Camera]]
+    <li>[[Key inputs]]
+    <li>[[To do and future updates]]
 </ul>
