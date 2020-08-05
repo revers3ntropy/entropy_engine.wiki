@@ -4,15 +4,17 @@
   <li>[[Example Game]]
   <li>[[Sprites]]
   <li>[[Scripts]]
-    <ul><li>[[built in functions]]</li></ul></li>
+    <ul>
+      <li>[[built in functions]]
+      <li>[[Initialiser]]
+    </ul>
   <li>[[Components]]
     <ul>
-      <li>[[body component]]</li>
-      <li>[[collider component]]</li>
-      <li>[[image component]]</li>
-      <li>[[button components]]</li>
+      <li>[[body component]]
+      <li>[[collider component]]
+      <li>[[image component]]
+      <li>[[button components]]
     </ul>
-    </li>
     <li>[[Camera]]
     <li>[[Key inputs]]
     <li>[[Other functions]]
