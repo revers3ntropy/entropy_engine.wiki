@@ -7,6 +7,7 @@
     <ul>
       <li>[[built in functions]]
       <li>[[Initialiser]]
+      <li>[[prefabs]]
     </ul>
   <li>[[Components]]
     <ul>
