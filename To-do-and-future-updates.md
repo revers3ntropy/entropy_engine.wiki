@@ -1,8 +1,8 @@
 This is a list of things which might be changed in the future.
 
 ## Known bugs
-- [X] collisions don't work
-- [ ] moving doesn't work
+- [ ] collisions don't work
+- [x] moving doesn't work
 
 ***
 
