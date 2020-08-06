@@ -21,5 +21,5 @@
     <li>[[Camera]]
     <li>[[Key inputs]]
     <li>[[Other functions]]
-    <li>[[To do and future updates]]
+    <li>[[Updates]]
 </ul>
