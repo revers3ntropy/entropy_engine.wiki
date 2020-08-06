@@ -19,6 +19,7 @@ class PlayerController:
         # some player initialisation
         self.body.set_gravity(1.5)
         self.collider.set_bounce(0.1)
+        self.collider.set_size((10, 20))
 
     def die(self):
         # sends the player back to the start
@@ -138,5 +139,4 @@ camera_controller.set_script(CameraController(ee.find_sprite('camera').get_compo
 
 # runs the game
 ee.run_game()
-
 ```
