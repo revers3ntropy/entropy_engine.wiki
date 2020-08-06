@@ -1,4 +1,4 @@
-To get wether or not a key is being pressed, simple use the following function:
+To get wether or not a key is being pressed, simply use the following function:
 
 ```python
 import entropy_engine as ee
