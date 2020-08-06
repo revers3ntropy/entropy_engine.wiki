@@ -8,7 +8,7 @@ This is a list of things which might be changed in the future.
 ## Alpha 1.1 & 1.2
 - [ ] finish wiki
 - [ ] tidy up and comment code
-- [ ] custom cursors
+- [X] custom cursors
 
 ***
 
