@@ -1,4 +1,4 @@
-This is a list of things which might be changed in the future.
+This is a list of past and future updates, and known bugs.
 
 ## Known bugs
 - [ ] collisions don't work when using body.move()
@@ -12,6 +12,7 @@ This is a list of things which might be changed in the future.
 ***
 
 ## Alpha 1.3
+- [ ] make all inputs stable
 - [ ] image component animations
 - [ ] try to fix collisions
 - [ ] sprite tags
