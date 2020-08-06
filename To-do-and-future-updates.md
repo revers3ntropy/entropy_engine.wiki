@@ -1,7 +1,7 @@
 This is a list of things which might be changed in the future.
 
 ## Known bugs
-- [ ] collisions don't work
+- [X] collisions don't work
 
 ***
 
