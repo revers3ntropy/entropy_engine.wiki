@@ -6,7 +6,7 @@ If you fall off, then the death counter goes up.
 ```python
 # initialising entropy engine
 import entropy_engine as ee
-ee.init((1000, 750))
+ee.init((1000, 800))
 
 
 # the script to control the player (this might be in another file in your game, but I have everything in one file for simplicity)
@@ -17,15 +17,15 @@ class PlayerController:
         self.colliding_with = None
         self.deaths = 0
         # some player initialisation
-        self.body.set_gravity(1)
-        self.collider.set_bounce(1)
+        self.body.set_gravity(1.5)
+        self.collider.set_bounce(0.1)
 
     def die(self):
         # sends the player back to the start
         self.body.go_to((0, 0))
         self.deaths += 1
-        # so the player doesn't keep the velocity from when they were falling
-        self.body.set_velocity((0, 0))
+        # so the player doesn't keep the velocity from when they were falling (smooth transition when deactivated)
+        # self.body.set_velocity((0, 6))
 
     # automatically called every tick
     def update(self):
@@ -138,4 +138,5 @@ camera_controller.set_script(CameraController(ee.find_sprite('camera').get_compo
 
 # runs the game
 ee.run_game()
+
 ```
