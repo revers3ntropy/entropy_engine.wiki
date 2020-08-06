@@ -1,14 +1,12 @@
 This is a list of things which might be changed in the future.
 
 ## Known bugs
-- [ ] collisions don't work
-- [x] moving doesn't work
+- [ ] collisions don't work when using body.move()
 
 ***
 
 ## Alpha 1.1 & 1.2
 - [x] finish wiki
-- [ ] tidy up and comment code
 - [X] custom cursors
 
 ***
