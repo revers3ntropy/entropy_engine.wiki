@@ -7,7 +7,7 @@ This is a list of things which might be changed in the future.
 ***
 
 ## Alpha 1.1 & 1.2
-- [ ] finish wiki
+- [x] finish wiki
 - [ ] tidy up and comment code
 - [X] custom cursors
 
@@ -17,6 +17,8 @@ This is a list of things which might be changed in the future.
 - [ ] image component animations
 - [ ] try to fix collisions
 - [ ] sprite tags
+- [ ] multi-hitbox colliders
+- [ ] automatically generated hit boxes
 
 
 ***
@@ -29,9 +31,7 @@ This is a list of things which might be changed in the future.
 - [ ] improved writing
 - [ ] available from `pip install entropy_engine`
 - [ ] simple shape images
-- [ ] automatically generated hit boxes
 - [ ] circular and triangular colliders
-- [ ] multi-hitbox colliders
 - [ ] sprite and ui rendering levels
 
 ***
