@@ -1,7 +1,8 @@
 This is a list of past and future updates, and known bugs.
 
 ## Known bugs
-- [ ] collisions/ movement doesn't work
+- [ ] collisions/ movement very buggy
+- [ ] colours are using both old and new systems compatibly - colours don't work
 
 ***
 
