@@ -1,7 +1,7 @@
 This is a list of past and future updates, and known bugs.
 
 ## Known bugs
-- [ ] collisions don't work when using body.move()
+- [ ] collisions and moving with a collider are broken
 
 ***
 
@@ -12,12 +12,14 @@ This is a list of past and future updates, and known bugs.
 ***
 
 ## Alpha 1.3
-- [ ] make all inputs stable
-- [ ] image component animations
+- [x] make all inputs stable
+- [x] improved quality of life stuff
+- [x] image component animations
 - [ ] try to fix collisions
-- [ ] sprite tags
+- [x] sprite tags
 - [ ] multi-hitbox colliders
 - [ ] automatically generated hit boxes
+- [ ] circular and rectangular renderers
 
 
 ***
