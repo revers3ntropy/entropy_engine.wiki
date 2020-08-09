@@ -5,7 +5,7 @@
   <li>[[Sprites]]
     <ul>
        <li>[[prefabs]]
-       <li>[[tags]]
+       <li>[[tag]]
     </ul>
   <li>[[Scripts]]
     <ul>
