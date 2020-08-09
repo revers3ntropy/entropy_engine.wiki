@@ -5,6 +5,7 @@
   <li>[[Sprites]]
     <ul>
        <li>[[prefabs]]
+       <li>[[tags]]
     </ul>
   <li>[[Scripts]]
     <ul>
@@ -16,6 +17,7 @@
       <li>[[body component]]
       <li>[[collider component]]
       <li>[[image component]]
+      <li>[[animation component]]
       <li>[[button components]]
     </ul>
     <li>[[Camera]]
