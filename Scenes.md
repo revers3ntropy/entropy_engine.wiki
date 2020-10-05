@@ -48,4 +48,4 @@ scene.get_sprites()
 scene.get_ui_elements()
 ```
 
-For the ui_controller and sprite_controller, see
+For the ui_controller and sprite_controller, see [[UI controller]] and [[Sprite controller]].
