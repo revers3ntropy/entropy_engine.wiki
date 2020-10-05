@@ -1,0 +1,1 @@
+The UI controller holds the list of UI elements in a scene, and is the interface to interact with them.
