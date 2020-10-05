@@ -2,7 +2,6 @@ This is a list of past and future updates, and known bugs.
 
 ## Known bugs
 - [ ] collisions/ movement very buggy
-- [ ] colours are using both old and new systems incompatibly - colours don't work
 
 ***
 
@@ -12,7 +11,7 @@ This is a list of past and future updates, and known bugs.
 - [x] improved usability and quality of life stuff
 - [ ] try to fix collisions
 - [x] sprite tags
-- [ ] multi-hitbox colliders
+- [x] multi-hitbox colliders
 - [ ] automatically generated hit boxes
 - [ ] rect and circle renderers
 - [ ] properly comment all code
@@ -22,7 +21,7 @@ This is a list of past and future updates, and known bugs.
 
 ## 1.0
 - [ ] save data to file, and retrieve
-- [ ] scenes
+- [x] scenes
 - [ ] improved gravity
 - [ ] particle system for sprites
 - [ ] test framework
