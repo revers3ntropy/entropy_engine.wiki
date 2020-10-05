@@ -2,10 +2,16 @@
   <li>[[Home]]
   <li>[[Getting Started]]
   <li>[[Example Game]]
+  <li>[[Scenes]]
   <li>[[Sprites]]
     <ul>
+       <li>[[Sprite controller]]
        <li>[[prefabs]]
        <li>[[tag]]
+    </ul>
+  <li>[[UI elements]]
+    <ul>
+      <li>[[UI controller]]
     </ul>
   <li>[[Scripts]]
     <ul>
