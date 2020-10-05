@@ -26,5 +26,26 @@ ee.scene_manager.get_scene(0)
 You can interact with the current scene by default, or access any scene through the get_scene() or current_scene(). Then you can use these commands directly with the scene:
 
 ```python
+# creates a sprite in the scene, returns the sprite
+scene.create_sprite('name')
 
+# creates and returns a empty ui element
+scene.create_ui_element('name')
+
+# returns a list of all sprites with the tag passed in
+scene.find_all_with_tag(tag)
+
+# controls sprites
+scene.sprite_controller
+
+# controls ui
+scene.ui_controller
+
+# returns a list of all sprites
+scene.get_sprites()
+
+# returns a list of all ui elements
+scene.get_ui_elements()
 ```
+
+For the ui_controller and sprite_controller, see
