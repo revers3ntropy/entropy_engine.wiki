@@ -1,0 +1,1 @@
+UI elements are the top layer of what the player can see. Elements such as buttons and text boxes can act as input options for the user. 
