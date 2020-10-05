@@ -1,0 +1,1 @@
+The Sprite controller holds the list of sprites in the scene, and acts as an interface to control them. 
