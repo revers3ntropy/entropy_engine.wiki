@@ -28,6 +28,7 @@
     </ul>
     <li>[[Camera]]
     <li>[[Key inputs]]
+    <li>[[File manipulation]]
     <li>[[Other functions]]
     <li>[[Updates history]]
 </ul>
